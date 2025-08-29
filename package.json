@@ -7,7 +7,7 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "prepare": "(svelte-kit sync || echo '') && npm run smui-theme-light && npm run smui-theme-dark",
+    "prepare": "(svelte-kit sync || echo '') && mkdir -p build && npm run smui-theme-light && npm run smui-theme-dark",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "lint": "eslint .",
