@@ -1,0 +1,33 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+
+  "footer": "Works only on chatgpt.com · Not affiliated with OpenAI",
+
+  "welcome_meta_title": "Welcome - ChatGPT Tweaker",
+  "welcome_title": "Welcome to ChatGPT Tweaker",
+  "welcome_subtitle": "Diagnose ChatGPT’s interface and apply small compatibility fixes.",
+  "welcome_description": "Some features work right away without any special modes.\n\nAdvanced tools require diagnostic mode. In that case, the browser will briefly show its standard “debugging enabled” banner, which disappears after a few seconds. It’s safe and always under your control.\n\nYou can enable or disable diagnostics anytime in the extension settings.",
+  "welcome_standard_mode": "Standard Mode",
+  "welcome_standard_mode_description": "Temporary chat in custom GPTs\n\nSmall interface improvements",
+  "welcome_diagnostic_mode": "Diagnostic Mode",
+  "welcome_diagnostic_mode_description": "Regenerate messages, including those with images, in projects and in custom GPTs\n\nEdit messages with attached files\n\nView internal prompts for image generation\n\nDisplay a list of all user files",
+  "welcome_open_faq": "Open FAQ",
+
+  "faq_meta_title": "FAQ - ChatGPT Tweaker",
+  "faq_q_3d49e4": "Where can I find the extension settings?",
+  "faq_a_3d49e4": "Click the extension’s icon in the top-right corner of your browser. From there you can enable Diagnostic mode and adjust other features.",
+  "faq_q_443040": "Why isn’t the extension working?",
+  "faq_a_443040": "ChatGPT’s site is updated very often, and we have to adjust the extension accordingly. Every few minutes the extension refreshes its configuration. If you tried it right at that moment, it may not have loaded the latest settings yet. Please wait a few minutes and try again.",
+  "faq_q_e0f137": "The extension still doesn’t work!",
+  "faq_a_e0f137": "Make sure you’ve enabled the advanced Diagnostic mode (DevTools) in the settings. Some features are only available there. Also check that you’re on https://chatgpt.com/ and that no other extensions are interfering.",
+  "faq_q_53124e": "Why does the extension send requests to a server?",
+  "faq_a_53124e": "We never send your personal data anywhere. The only thing the extension fetches is a small configuration file with the latest fixes, updated every few minutes. This keeps it working even if ChatGPT changes something on their side.",
+  "faq_q_c3c970": "Where did my old files come from?",
+  "faq_a_c3c970": "They’re already stored on ChatGPT’s own servers. The site just doesn’t provide a button to view them. The extension only reveals what’s already there — it does not upload, store, or copy your files.",
+  "faq_q_431c7e": "Can this extension unlock a paid subscription for free?",
+  "faq_a_431c7e": "No. The extension cannot and will not bypass subscriptions or account limits. It only improves interface usability.",
+  "faq_q_73d8cc": "Why do I see a “debugging enabled” banner?",
+  "faq_a_73d8cc": "Some advanced features require Chrome’s diagnostic mode. When you enable it, the browser shows a standard banner for a few seconds. This is normal and disappears automatically.",
+  "faq_q_c0d97a": "Is my data safe?",
+  "faq_a_c0d97a": "Yes. All features run locally in your browser. The extension doesn’t collect or share your personal chats, prompts, or files."
+}
