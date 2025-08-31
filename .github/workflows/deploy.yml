@@ -19,6 +19,10 @@ jobs:
           node-version: 24
           cache: npm
 
+      - name: Create env file
+        run: |
+          echo VITE_EMAIL=${{ vars.VITE_EMAIL }} >> .env
+
       - name: Install deps
         run: npm ci
 
