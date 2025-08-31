@@ -14,6 +14,11 @@
   "welcome_open_faq": "Open FAQ",
 
   "faq_meta_title": "FAQ - ChatGPT Tweaker",
+  "faq_title": "Frequently Asked Questions",
+  "faq_q_64edd8": "What should I know if I use Chrome, Edge, Opera, Brave, or Yandex?",
+  "faq_a_64edd8": "For some advanced features, these browsers require enabling Diagnostic mode (DevTools). Without it, only the basic functions will work. The mode is optional, safe, and can be turned off anytime in the extension settings. When enabled, the browser will briefly show its standard “debugging” banner.",
+  "faq_q_7ed0eb": "What should I know if I use Firefox?",
+  "faq_a_7ed0eb": "In Firefox everything works out of the box. Diagnostic mode is not needed, since Firefox extensions have more flexibility. All features are available without the extra banner.",
   "faq_q_3d49e4": "Where can I find the extension settings?",
   "faq_a_3d49e4": "Click the extension’s icon in the top-right corner of your browser. From there you can enable Diagnostic mode and adjust other features.",
   "faq_q_443040": "Why isn’t the extension working?",
@@ -27,7 +32,8 @@
   "faq_q_431c7e": "Can this extension unlock a paid subscription for free?",
   "faq_a_431c7e": "No. The extension cannot and will not bypass subscriptions or account limits. It only improves interface usability.",
   "faq_q_73d8cc": "Why do I see a “debugging enabled” banner?",
-  "faq_a_73d8cc": "Some advanced features require Chrome’s diagnostic mode. When you enable it, the browser shows a standard banner for a few seconds. This is normal and disappears automatically.",
+  "faq_a_73d8cc": "Some advanced features require diagnostic mode. When you enable it, the browser shows a standard banner for a few seconds. This is normal and disappears automatically. If you want to avoid seeing it, you can simply keep Diagnostic mode turned off, or use Firefox, where these features work without debugging at all.",
   "faq_q_c0d97a": "Is my data safe?",
-  "faq_a_c0d97a": "Yes. All features run locally in your browser. The extension doesn’t collect or share your personal chats, prompts, or files."
+  "faq_a_c0d97a": "Yes. All features run locally in your browser. The extension doesn’t collect or share your personal chats, prompts, or files.",
+  "faq_contact": "Didn't find the answer you were looking for? Contact us at {email}."
 }

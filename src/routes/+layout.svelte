@@ -43,6 +43,7 @@
     --primary-color: #7877c6;
     --text-color: #262626;
     --secondary-text-color: #282a2e;
+    --link-color: color-mix(in srgb, var(--primary-color), #000 25%);
     --elevated-background-color: linear-gradient(
         to bottom,
         color-mix(in srgb, var(--primary-color), transparent 85%),
@@ -54,6 +55,7 @@
     @media (prefers-color-scheme: dark) {
       --text-color: #d9d9d9;
       --secondary-text-color: #b6bed1;
+      --link-color: color-mix(in srgb, var(--primary-color), #fff 25%);
       --elevated-background-color: linear-gradient(to bottom, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.07));
       --elevated-box-shadow: 0 0 18px 3px rgba(0, 0, 0, 0.3);
     }
@@ -63,6 +65,7 @@
     margin: 0;
     font-family: Inter, Arial, sans-serif;
 
+    /*noinspection CssUnusedSymbol*/
     & .mdc-icon-button__icon {
       line-height: 0;
     }
@@ -70,6 +73,15 @@
 
   :global(h1, h2, h3, h4, h5, h6, p) {
     margin: 0;
+  }
+
+  :global(a) {
+    color: var(--link-color);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
   }
 
   .bg-1 {

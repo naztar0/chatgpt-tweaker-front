@@ -3,10 +3,13 @@
   import IconButton, { Icon } from '@smui/icon-button';
 
   import { m } from '$lib/paraglide/messages';
+  import { EMAIL } from '$lib/config';
   import logo from '$lib/assets/logo.png';
   import ArrowDown from '$lib/assets/icons/keyboard_arrow_down.svelte';
 
   const contents = [
+    [m.faq_q_64edd8(), m.faq_a_64edd8()],
+    [m.faq_q_7ed0eb(), m.faq_a_7ed0eb()],
     [m.faq_q_3d49e4(), m.faq_a_3d49e4()],
     [m.faq_q_443040(), m.faq_a_443040()],
     [m.faq_q_e0f137(), m.faq_a_e0f137()],
@@ -27,9 +30,12 @@
 </svelte:head>
 
 <div class="container">
-  <div class="logo">
-    <img class="main" src={logo} alt="logo" />
-    <img class="sec" src={logo} alt="logo" />
+  <div class="header">
+    <div class="logo">
+      <img class="main" src={logo} alt="logo" />
+      <img class="sec" src={logo} alt="logo" />
+    </div>
+    <h1 class="title">{m.faq_title()}</h1>
   </div>
   <Accordion>
     {#each contents as content, i (i)}
@@ -47,6 +53,9 @@
       </Panel>
     {/each}
   </Accordion>
+  <div class="footer">
+    {@html m.faq_contact({ email: `<a href="mailto:${EMAIL}">${EMAIL}</a>` })}
+  </div>
 </div>
 
 
@@ -57,25 +66,37 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 5rem;
+    gap: 3rem;
 
-    & .logo {
-      position: relative;
+    & .header {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
 
-      & .main {
-        width: 100px;
-        animation: spin 2s ease-out 1;
+      & .logo {
+        position: relative;
+
+        & .main {
+          width: 100px;
+          animation: spin 2s ease-out 1;
+        }
+
+        & .sec {
+          width: 70px;
+          position: absolute;
+          top: -18px;
+          right: -50px;
+          animation: spin-enter 2s ease-out 1;
+          opacity: 0;
+          filter: hue-rotate(130deg) saturate(1.5);
+        }
       }
+    }
 
-      & .sec {
-        width: 70px;
-        position: absolute;
-        top: -18px;
-        right: -50px;
-        animation: spin-enter 2s ease-out 1;
-        opacity: 0;
-        filter: hue-rotate(130deg) saturate(1.5);
-      }
+    & .footer {
+      font-size: 1rem;
     }
   }
 
