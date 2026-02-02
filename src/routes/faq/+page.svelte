@@ -4,6 +4,7 @@
 
   import { m } from '$lib/paraglide/messages';
   import { EMAIL } from '$lib/config';
+  import { toParagraphs } from '$lib/utils/helpers';
   import logo from '$lib/assets/logo.png';
   import ArrowDown from '$lib/assets/icons/keyboard_arrow_down.svelte';
 
@@ -50,7 +51,11 @@
             </IconButton>
           {/snippet}
         </Header>
-        <Content>{content[1]}</Content>
+        <Content>
+          {#each toParagraphs(content[1]) as p, i (i)}
+            <p>{p}</p>
+          {/each}
+        </Content>
       </Panel>
     {/each}
   </Accordion>
